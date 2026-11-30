@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ads 233 vs 267 · TechNext</title>
+<title>Ads 233 vs 267 + Tests · TechNext</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
@@ -48,6 +48,24 @@
     .cell[data-ad="267"] { order: 2; }
     .cell[data-ad="267"].head { margin-top: 24px; }
     .head { position: static; }
+  }
+
+  /* test ads 279-281: three columns, same rows */
+  .tests { margin-top: 40px; }
+  .sec { margin-bottom: 16px; }
+  .sech { font: 800 clamp(20px, 2.4vw, 26px)/1.2 'Plus Jakarta Sans', Inter, sans-serif; color: var(--ink); letter-spacing: -.02em; }
+  .sec p { margin-top: 6px; color: var(--muted); font-size: 14px; }
+  .cmp3 { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 16px; }
+  .cmp3 .head { top: 0; }
+  .pill.plan { background: #EEF2FB; color: var(--blue-d); }
+  .cmp3 .caption { overflow-wrap: anywhere; }
+  @media (max-width: 900px) {
+    .cmp3 { display: flex; flex-direction: column; }
+    .cmp3 .cell[data-ad="279"] { order: 1; }
+    .cmp3 .cell[data-ad="280"] { order: 2; }
+    .cmp3 .cell[data-ad="281"] { order: 3; }
+    .cmp3 .cell[data-ad="280"].head, .cmp3 .cell[data-ad="281"].head { margin-top: 24px; }
+    .cmp3 .head { position: static; }
   }
 </style>
 </head>
@@ -133,6 +151,79 @@ Secure your BIR Compliance Blueprint in a 15 minute online meeting 👉
     <div class="cell last" data-ad="233"><div class="k">Results so far (Meta, 26 Oct to 24 Nov)</div><div class="num">77<small>leads</small> · US$5.36<small>per lead</small></div></div>
     <div class="cell last" data-ad="267"><div class="k">Results so far (Meta, 26 Oct to 24 Nov)</div><div class="num">115<small>leads</small> · US$2.90<small>per lead</small></div></div>
   </div>
+
+
+  <section class="tests">
+  <header class="sec">
+    <h2 class="sech">Test ads 279-281 · BIR CAS Angle Test</h2>
+    <p>Planned new campaign "BIR CAS - Angle Test - Leads PH (Ads 279-281, Dec 2026)". Not live yet: posters and captions approved for review, launch waits for the owner's go. Status as of 1 Dec 2026.</p>
+  </header>
+  <div class="cmp3">
+    <div class="cell head" data-ad="279"><h2>Ad 279 · Business owners</h2><div class="sub">Poster title: Stop Risking Penalties.</div><span class="pill plan">Planned, not live</span></div>
+    <div class="cell head" data-ad="280"><h2>Ad 280 · SAP, QuickBooks, Excel users</h2><div class="sub">Poster title: Ditch Manual Exports. (English poster, Taglish caption)</div><span class="pill plan">Planned, not live</span></div>
+    <div class="cell head" data-ad="281"><h2>Ad 281 · 31 Dec deadline</h2><div class="sub">Poster title: Act Before 31 December.</div><span class="pill plan">Planned, not live</span></div>
+    <div class="cell poster" data-ad="279"><div class="k">Poster</div><a href="img/ad-279-owner-paper-storm.jpg" target="_blank" rel="noopener"><img src="img/ad-279-owner-paper-storm.jpg" width="1080" height="1350" loading="lazy" alt="Ad 279 poster: Stop Risking Penalties. Get Your BIR CAS Set Up in 5 Days*"></a></div>
+    <div class="cell poster" data-ad="280"><div class="k">Poster</div><a href="img/ad-280-sap-funnel-machine.jpg" target="_blank" rel="noopener"><img src="img/ad-280-sap-funnel-machine.jpg" width="1080" height="1350" loading="lazy" alt="Ad 280 poster: Ditch Manual Exports. Switch to a BIR CAS in 5 Days*"></a></div>
+    <div class="cell poster" data-ad="281"><div class="k">Poster</div><a href="img/ad-281-deadline-flying-pages.jpg" target="_blank" rel="noopener"><img src="img/ad-281-deadline-flying-pages.jpg" width="1080" height="1350" loading="lazy" alt="Ad 281 poster: Act Before 31 December. Start Your 5 Days* BIR CAS Set-Up Today"></a></div>
+    <div class="cell" data-ad="279"><div class="k">Headline</div><div class="big">Get Your BIR CAS Set Up in 5 Days*</div></div>
+    <div class="cell" data-ad="280"><div class="k">Headline</div><div class="big">Switch Na sa BIR CAS in 5 Days*</div></div>
+    <div class="cell" data-ad="281"><div class="k">Headline</div><div class="big">Book Your Blueprint Call Today</div></div>
+    <div class="cell" data-ad="279"><div class="k">Description</div><div class="v">Free 15 minute online meeting.</div></div>
+    <div class="cell" data-ad="280"><div class="k">Description</div><div class="v">Free 15 minute online meeting.</div></div>
+    <div class="cell" data-ad="281"><div class="k">Description</div><div class="v">Free 15 minute online meeting.</div></div>
+    <div class="cell" data-ad="279"><div class="k">Caption (primary text)</div><div class="caption">Stop risking penalties.
+
+Manual books slow your business down and leave gaps the BIR can question. Paper receipts, Excel sheets and late entries pile up fast.
+
+Get your BIR CAS set up in 5 Days* with a BIR Compliance Expert beside you. We set it up with you and your team, from the records you already keep.
+
+*Timing depends on scope and data quality. TechNext is not affiliated with the BIR.
+
+Book your free 15 minute BIR Compliance Blueprint call now.
+👉 https://technext.odoo.com/book/c82cf8a9?utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign=bir-cas-angle-test-dec&amp;utm_content=ad279-owner
+
+#BIRCAS #BIRCompliance #BusinessOwnerPH #SmallBusinessPH #BIRPhilippines #TaxCompliancePH #TechNext</div></div>
+    <div class="cell" data-ad="280"><div class="k">Caption (primary text)</div><div class="caption">Tama na ang manual export.
+
+Hindi dapat paulit-ulit na nire-rebuild ng finance team mo ang BIR reports every month. Export dito, copy-paste doon, ayos ulit sa Excel. Sayang ang oras.
+
+From SAP, QuickBooks o Excel, lipat na sa isang BIR CAS na set up in 5 Days*. Kasama mo ang aming BIR Compliance Expert every step of the way.
+
+*Depende ang timing sa scope at data quality. TechNext is not affiliated with the BIR.
+
+Mag-book na ng free 15 minute Blueprint call today.
+👉 https://technext.odoo.com/book/c82cf8a9?utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign=bir-cas-angle-test-dec&amp;utm_content=ad280-sap-taglish
+
+#BIRCAS #BIRCompliance #FinanceTeamPH #AccountingPH #BIRPhilippines #NegosyoPH #TechNext</div></div>
+    <div class="cell" data-ad="281"><div class="k">Caption (primary text)</div><div class="caption">Act before 31 December.
+
+The BIR EIS (E-Invoicing) Deadline lands on 31 December 2026. Year-end is the busiest time for every finance team, so do not leave your books to the last week.
+
+Start your 5 Days* BIR CAS Set-Up today. A BIR Compliance Expert walks you through what your business needs, step by step.
+
+*Timing depends on scope and data quality. TechNext is not affiliated with the BIR.
+
+Book your free 15 minute Blueprint call now.
+👉 https://technext.odoo.com/book/c82cf8a9?utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign=bir-cas-angle-test-dec&amp;utm_content=ad281-deadline
+
+#BIRCAS #BIRDeadline #BIRCompliance #TaxPH #BIRPhilippines #YearEndPH #TechNext</div></div>
+    <div class="cell" data-ad="279"><div class="k">Button</div><div class="v">Book now (poster button: Talk to BIR Expert Adviser)</div></div>
+    <div class="cell" data-ad="280"><div class="k">Button</div><div class="v">Book now (poster button: Talk to BIR Expert Adviser)</div></div>
+    <div class="cell" data-ad="281"><div class="k">Button</div><div class="v">Book now (poster button: Talk to BIR Expert Adviser)</div></div>
+    <div class="cell" data-ad="279"><div class="k">Connected link</div><div class="v">Straight to the Odoo booking page (BIR Compliance Blueprint, 15 min)<br><a class="url" href="https://technext.odoo.com/book/c82cf8a9" target="_blank" rel="noopener">technext.odoo.com/book/c82cf8a9</a></div></div>
+    <div class="cell" data-ad="280"><div class="k">Connected link</div><div class="v">Straight to the Odoo booking page (BIR Compliance Blueprint, 15 min)<br><a class="url" href="https://technext.odoo.com/book/c82cf8a9" target="_blank" rel="noopener">technext.odoo.com/book/c82cf8a9</a></div></div>
+    <div class="cell" data-ad="281"><div class="k">Connected link</div><div class="v">Straight to the Odoo booking page (BIR Compliance Blueprint, 15 min)<br><a class="url" href="https://technext.odoo.com/book/c82cf8a9" target="_blank" rel="noopener">technext.odoo.com/book/c82cf8a9</a></div></div>
+    <div class="cell" data-ad="279"><div class="k">Tracking</div><div class="v"><code>utm_campaign=bir-cas-angle-test-dec</code> <code>utm_content=ad279-owner</code></div></div>
+    <div class="cell" data-ad="280"><div class="k">Tracking</div><div class="v"><code>utm_campaign=bir-cas-angle-test-dec</code> <code>utm_content=ad280-sap-taglish</code></div></div>
+    <div class="cell" data-ad="281"><div class="k">Tracking</div><div class="v"><code>utm_campaign=bir-cas-angle-test-dec</code> <code>utm_content=ad281-deadline</code></div></div>
+    <div class="cell" data-ad="279"><div class="k">Audience</div><div class="v">Whole Philippines, ages 25 to 65, broad (one shared ad set)</div></div>
+    <div class="cell" data-ad="280"><div class="k">Audience</div><div class="v">Whole Philippines, ages 25 to 65, broad (one shared ad set)</div></div>
+    <div class="cell" data-ad="281"><div class="k">Audience</div><div class="v">Whole Philippines, ages 25 to 65, broad (one shared ad set)</div></div>
+    <div class="cell last" data-ad="279"><div class="k">Results so far</div><div class="num">Not launched<small>planned 2 to 15 Dec</small></div></div>
+    <div class="cell last" data-ad="280"><div class="k">Results so far</div><div class="num">Not launched<small>planned 2 to 15 Dec</small></div></div>
+    <div class="cell last" data-ad="281"><div class="k">Results so far</div><div class="num">Not launched<small>planned 2 to 15 Dec</small></div></div>
+  </div>
+  </section>
 
   <footer>Meta-reported leads, not yet checked against Odoo CRM. TechNext is not affiliated with the BIR.</footer>
 </div>
